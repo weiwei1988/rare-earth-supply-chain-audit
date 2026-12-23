@@ -220,6 +220,11 @@ export async function loadDataset() {
     assertSubset(company.subs, subIds, `${company.name} の subs`);
     assertSubset(company.stages, stageIds, `${company.name} の stages`);
     assertSubset(company.tags, ELEMENTS, `${company.name} の tags`);
+    // tradeSubs は、その企業が自社で製造せず商社として扱うサブカテゴリー（クリティカル度の代表企業を選ぶときに、同じ水準ならメーカーを優先する）
+    if (company.tradeSubs !== undefined) {
+      if (!Array.isArray(company.tradeSubs) || !company.tradeSubs.length) throw new ValidationError(`${company.name} の tradeSubs が不正です。`);
+      assertSubset(company.tradeSubs, company.subs, `${company.name} の tradeSubs`);
+    }
     // subEls は「その企業が、そのサブカテゴリーで、どの元素に関わるか」。tags はその和集合になる。
     if (!company.subEls || typeof company.subEls !== "object" || Array.isArray(company.subEls)) {
       throw new ValidationError(`${company.name} に subEls がありません（サブカテゴリーごとの元素）。`);
