@@ -24,14 +24,14 @@ report.subcategories = dataset.subcategories.length;
 report.stages = dataset.stages.length;
 
 // --- 構造・公開データ ------------------------------------------------------
-check("6工程・51分類・244社", dataset.stages.length === 6 && dataset.subcategories.length === 51 && dataset.companies.length === 244);
+check("6工程・51分類・249社", dataset.stages.length === 6 && dataset.subcategories.length === 51 && dataset.companies.length === 249);
 check(
   "工程名称を6工程構造へ更新",
   sameJson(dataset.stages.map((stage) => stage.label), ["海外の資源・分離", "素材", "材料", "部材", "モジュール・機器", "装備・システム"]),
 );
 check(
   "工程別の延べ企業数",
-  sameJson(Object.fromEntries([2, 3, 4, 5, 6].map((stage) => [stage, dataset.companies.filter((company) => company.stages.includes(stage)).length])), { 2: 9, 3: 26, 4: 45, 5: 81, 6: 130 }),
+  sameJson(Object.fromEntries([2, 3, 4, 5, 6].map((stage) => [stage, dataset.companies.filter((company) => company.stages.includes(stage)).length])), { 2: 15, 3: 28, 4: 46, 5: 81, 6: 130 }),
 );
 check(
   "列順が全51分類を工程ごとに一度ずつ指定",

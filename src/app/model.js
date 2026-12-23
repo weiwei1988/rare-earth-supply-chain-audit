@@ -33,7 +33,9 @@ function criticalityPoints(){
       var down=walk(s.id,false),companies=data.filter(function(c){return c.subs.some(function(id){return down.has(id)&&path.has(id)&&companyHasElement(c,id,element)})});
       var members=graph.members.get(s.id),level=1;
       members.forEach(function(c){level=Math.max(level,shareEntry(c.id,s.id,element).level)});
-      var representative=members.find(function(c){return shareEntry(c.id,s.id,element).level===level});
+      // 代表企業は最も高い水準の企業。同じ水準なら、その工程を商社として扱う企業（tradeSubs）よりメーカーを先に選ぶ
+      var top=members.filter(function(c){return shareEntry(c.id,s.id,element).level===level});
+      var representative=top.find(function(c){return!(c.tradeSubs&&c.tradeSubs.indexOf(s.id)>=0)})||top[0];
       points.push({node:s.id,element:element,downstream:path.has(s.id)?companies.length:0,level:level,score:null,onPath:path.has(s.id),companies:members,downstreamCompanies:path.has(s.id)?companies:[],downstreamNodes:Array.from(down).filter(function(id){return path.has(id)}),representative:representative});
       var point=points[points.length-1];point.downstreamByStage=downstreamByStage(point);
     });

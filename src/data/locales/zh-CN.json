@@ -23,24 +23,24 @@
     },
     "seed-2": {
       "name": "三德（Proterial Magnetics旗下）",
+      "src": "https://www.santoku-corp.co.jp/news/20260701_1.html ／ https://www.santoku-corp.co.jp/company/about.html ／ https://www.santoku-corp.co.jp/business/jisyaku.html ／ https://www.dbj.jp/topics/branch_news/2016/files/0000024934_file1.pdf ／ https://www.nedo.go.jp/content/800058551.pdf",
       "own": "Proterial Magnetics的子公司，非上市（2026年7月1日起）",
       "rev": "约239亿日元（2018年3月财年）",
       "prod": "Nd磁体合金、Sm磁体合金、高纯度稀土金属、磁体回收再利用、钐磁体的磁粉与粘结磁体用复合材料",
-      "pos": "钕磁体合金在日本国内的份额为25%；在日本国内独家开展磁体制造过程中固体废料及研磨粉的回收业务（DBJ于2016年12月8日发布时的信息）。",
+      "pos": "钕磁体合金在日本国内的份额为25%；在日本国内独家开展磁体制造过程中固体废料及研磨粉的回收业务（DBJ于2016年12月8日发布时的信息）。在国家开发项目（2023〜2027财年）中担任Dy·Tb高精度分离技术和新型电解还原法的子项目负责人。",
       "def": "高性能磁体厂商的上游。日本国内循环与回收的关键环节",
       "chn": "高。需确认Dy/Tb/Sm原料与中国JV渠道、出口许可。",
-      "src": "https://www.santoku-corp.co.jp/news/20260701_1.html ／ https://www.santoku-corp.co.jp/company/about.html ／ https://www.santoku-corp.co.jp/business/jisyaku.html ／ https://www.dbj.jp/topics/branch_news/2016/files/0000024934_file1.pdf",
       "note": "正式商号为株式会社三德。2026年7月1日集团内重组后，由株式会社Proterial旗下转为株式会社Proterial Magnetics的子公司。Proterial本体作为另一法人单独收录 / 公司明确表示钐磁体材料同时生产烧结用与粘结磁体用，且粘结磁体用从合金到成品一贯生产 / DBJ于2016年12月8日发布的融资公告介绍了公司在稀土金属及合金制造领域拥有的多项专利、向日本国内外合金厂商提供技术许可，以及自主研发的镁锂合金“Sanmaria（サンマリア）”。"
     },
     "seed-3": {
       "name": "信越化学工业",
+      "src": "https://www.rare-earth.jp/product.html ／ https://www.shinetsu.co.jp/sec/takefu/ ／ https://www.shinetsu-rare-earth-magnet.jp/ ／ https://www.shinetsu.co.jp/en/news/news-release/shin-etsu-chemical-to-set-up-a-base-in-china-to-manufacture-magnet-alloys-for-rare-earth-magnets/ ／ https://www.shinetsu.co.jp/en/news/news-release/shin-etsu-chemical-to-double-its-production-capacity-of-rare-earth-magnets-in-vietnam/ ／ https://www.shinetsu.co.jp/wp-content/uploads/2025/07/20260428_con_J.pdf ／ https://www.jiji.com/jc/article?k=2026061100578&g=eco ／ https://www.fukuishimbun.co.jp/articles/-/2623075 ／ https://xtech.nikkei.com/atcl/nxt/mag/nmc/18/00012/00279/ ／ https://www.shinetsu.co.jp/en/sustainability/esg_environment/resource_saving/ ／ https://patents.google.com/patent/JP5276640B2/ja ／ https://www.microsi.com/?p=11285 ／ https://www.mitsubishielectric.co.jp/ja/pr/2026/0602_co/ ／ https://www.hitachi.com/ja-jp/press/articles/2026/04/0414/",
       "own": "上市公司 / 信越化学工业株式会社（东京证券交易所Prime，证券代码4063）。稀土的分离精炼和磁体由武生工厂（福井县越前市）承担，磁体合金由信越（长汀）科技（中国福建省，年产3,000吨）承担，分离精炼和烧结磁体由信越磁性材料越南公司（海防，磁体年产2,200吨）承担",
       "rev": "合并营业收入25,739亿日元，其中电子材料 10,157亿日元（2026年3月财年）。稀土磁体包含在电子材料业务中",
-      "prod": "稀土的分离精炼（氧化物纯度3N～6N。从数十纳米的微粉到热喷涂用的大粒径粉 QU·PQ 类型。另有氢氧化物·氟化物·复合氧化物）；耐等离子体涂层用的Y₂O₃·YOF热喷涂材料；钕磁体N系列（通过晶界扩散减少Dy·Tb的高矫顽力产品）；钐磁体R系列（Sm₂Co₁₇）；磁体合金；以及从磁体磨削粉和废旧HDD·电机中回收再利用；法拉第旋转器与光隔离器（通信波长用，以及1μm波段高功率光纤激光器用）",
+      "prod": "稀土的分离精炼（氧化物纯度3N～6N。从数十纳米的微粉到热喷涂用的大粒径粉 QU·PQ 类型。另有氢氧化物·氟化物·复合氧化物）；耐等离子体涂层用的Y₂O₃·YOF热喷涂材料；钕磁体N系列（通过晶界扩散减少Dy·Tb的高矫顽力产品）；钐磁体R系列（Sm₂Co₁₇）；磁体合金；以及从磁体磨削粉和废旧HDD·电机中回收再利用；法拉第旋转器与光隔离器（通信波长用，以及1μm波段高功率光纤激光器用）。自2026年6月起与三菱电机·Eco Advance合作，对废旧家用空调中的磁体进行分离精炼并再资源化（约占三菱电机在日本国内家用空调所用稀土的35%）。2026年4月与大金工业·日立制作所·东京Eco Recycle开始回收并再资源化商用空调压缩机中的磁体（计划于2027年全面运行）",
       "pos": "在日本国内屈指可数地实现从稀土分离精炼到合金、磁体的一体化生产，磁体产能居日本国内前列。Sm₂Co₁₇磁体领先同业率先量产，用于高温和航天领域。2026年6月宣布在福井县新建时隔18年的分离精炼工厂，投资规模350亿日元（其中175亿日元为政府补助），以提升日本国内的冶炼能力。在越南则实现分离精炼与烧结磁体的一体化生产",
       "def": "耐高温的Sm系磁体用于航空航天，Y₂O₃热喷涂材料用于半导体制造设备的耐等离子体涂层，磁体则连接到电机、执行器和国防电子元件。面向国防的直接供货未披露",
       "chn": "磁体合金的一部分在中国（福建省）生产。Dy、Tb等重稀土对中国依赖度高，公司正在推进从磨削粉（磁体加工中约产生两成）和废旧HDD、电机中回收，并确保中国以外的原料。企业自身的使用量和供应商未披露。",
-      "src": "https://www.rare-earth.jp/product.html ／ https://www.shinetsu.co.jp/sec/takefu/ ／ https://www.shinetsu-rare-earth-magnet.jp/ ／ https://www.shinetsu.co.jp/en/news/news-release/shin-etsu-chemical-to-set-up-a-base-in-china-to-manufacture-magnet-alloys-for-rare-earth-magnets/ ／ https://www.shinetsu.co.jp/en/news/news-release/shin-etsu-chemical-to-double-its-production-capacity-of-rare-earth-magnets-in-vietnam/ ／ https://www.shinetsu.co.jp/wp-content/uploads/2025/07/20260428_con_J.pdf ／ https://www.jiji.com/jc/article?k=2026061100578&g=eco ／ https://www.fukuishimbun.co.jp/articles/-/2623075 ／ https://xtech.nikkei.com/atcl/nxt/mag/nmc/18/00012/00279/ ／ https://www.shinetsu.co.jp/en/sustainability/esg_environment/resource_saving/ ／ https://patents.google.com/patent/JP5276640B2/ja ／ https://www.microsi.com/?p=11285",
       "note": "第02阶段、3为包含海外子公司和海外工厂在内的信越化学集团一体化生产范围 / 2026-09-23：补充电子材料分部的营收、产品等级、生产基地与产能、福井新工厂和回收再利用 / 2026-11-19：补充1μm波段高功率光纤激光器用光隔离器（Tb系氧化物旋转器）"
     },
     "seed-4": {
@@ -88,13 +88,13 @@
     },
     "seed-8": {
       "name": "住友金属矿山／住矿国富电子",
+      "src": "https://www.smm.co.jp/business/refining/products/scandium/ ／ https://www2.jpx.co.jp/disc/57130/140120160428470793.pdf ／ https://biz-journal.jp/economy/post_394881.html",
       "own": "住友金属矿山及100%子公司、住矿国富电子",
       "rev": "母公司为超过1,000亿日元 / 子公司未披露",
-      "prod": "以菲律宾产中间体为原料的高纯度Sc₂O₃、SmFeN磁粉Wellmax、粘结磁体用复合材料",
-      "pos": "在同一集团内拥有非中国Sc供应的日本国内核心企业和SmFeN的日本国内唯一基地",
+      "prod": "由菲律宾镍冶炼（Coral Bay Nickel）回收的中间品制成的高纯度Sc₂O₃（在播磨事业所完成最终产品，据2026年5月报道，计划将燃料电池用产品增产约2成）、SmFeN磁粉Wellmax、粘结磁体用复合材料",
+      "pos": "在同一集团内拥有非中国Sc供应的日本国内核心企业和SmFeN的日本国内唯一基地。Sc作为镍冶炼的副产品回收，2016年决定事业化，燃料电池用氧化钪与美国企业签有长期销售合同",
       "def": "SOFC、Al–Sc航空航天合金、激光与电子材料、无Dy磁体",
       "chn": "Sc为低至中（菲律宾→日本的替代供应方），Sm为高。需确认HPAL的投产情况、精炼基地的集中度和Sm原料。",
-      "src": "https://www.smm.co.jp/business/refining/products/scandium/",
       "note": "将母公司的Sc业务与实际制造子公司的Sm业务合并为一行"
     },
     "seed-10": {
@@ -348,25 +348,24 @@
     },
     "seed-34": {
       "name": "岩谷产业",
+      "src": "https://www.iwatani.co.jp/jpn/business/material/resources-advanced/products/re/ ／ https://www.meti.go.jp/press/2024/03/20250317001/20250317001.html",
       "own": "东京证券交易所Prime(8088)",
-      "rev": "超过1,000亿日元（例外）",
-      "prod": "Sc₂O₃包括稀土化合物的采购、日本国内研磨、质量保证",
-      "pos": "兼具商社职能与日本国内加工、质量保证的Sc流通节点",
-      "def": "向ScSZ、单晶、Al–Sc靶材以及航空航天和电子材料供应原料",
-      "chn": "高。需确认Sc₂O₃的供应国、制造商、日本国内加工前原产地、中国出口许可。",
-      "src": "https://www.iwatani.co.jp/jpn/business/material/resources-advanced/products/re/",
+      "rev": "合并销售额9,085亿日元（2026年3月财年）。稀土业务的营收未披露",
+      "prod": "包括Sc₂O₃·Y₂O₃·Sm₂O₃在内的各类稀土氧化物的采购、日本国内研磨、质量保证。Y₂O₃除一般品（5N）外，还备有微粒品·纳米级品（烧结助剂·电子元件添加剂）、高BET品（氮化物陶瓷的烧结助剂、介电陶瓷的添加材料）和造粒品，微粒品等在日本进行最终加工。氟化钇等稀土化合物。稀土金属（铽金属、镝铁合金等）的采购与供应。通过与JOGMEC共同出资的日法稀土，长期采购法国Caremag的重稀土（Dy·Tb）氧化物（计划于2027财年开始生产）",
+      "pos": "拥有多个采购来源，供应从轻稀土到中重稀土（Y·Dy·Tb·Sc等）的各类稀土氧化物以及稀土金属·化合物的商社（自身不生产稀土，而是采购后供应）。氧化物具备日本国内研磨加工和质量保证体系。Dy·Tb方面持有相当于日本未来需求约2成的长期供应合同",
+      "def": "以原料形式供应稀土氧化物·金属·化合物。Y₂O₃用于陶瓷烧结助剂、介电体（MLCC）添加材料和热喷涂，Sc₂O₃用于ScSZ、单晶和Al–Sc靶材，铽金属和镝铁合金用于稀土磁体，连接航空航天·国防电子元器件和电机的上游。未确认直接向国防交付",
+      "chn": "多数产品为海外制造，在日本进行最终加工和质量保证。按国家和企业划分的采购来源构成未披露。日本进口的Y·Dy·Tb对华依赖度较高。拥有多个采购来源，计划自2027财年起从中国以外（在法国从回收磁体和矿石中分离精炼）采购Dy·Tb",
       "note": "各公司的Sc采购比例未披露"
     },
     "seed-35": {
       "name": "O.S. Tech（オーエステック）",
-      "own": "非上市公司",
-      "rev": "规模较小，推定在筛选条件范围内",
-      "prod": "Sc金属、酸化Sc、Al–Sc用途用特殊稀有金属供应",
-      "pos": "少量、特殊规格的进口与流通节点",
-      "def": "航空航天Al合金、特殊光学膜、反应堆相关、研发",
-      "chn": "高。需确认制造国、进口来源、原产地证明、库存、再出口管理。",
-      "src": "https://www.ostech.co.jp/products/special_raremetal/scandium/",
-      "note": "量产产能和日本国内加工深度有待确认"
+      "src": "https://www.ostech.co.jp/products/special_raremetal/scandium/ ／ https://www.ostech.co.jp/products/special_raremetal/rare_earth/ ／ https://www.ostech.co.jp/company/ ／ https://www.ostech.co.jp/",
+      "own": "非上市公司。1992年10月成立，资本金3,000万日元，总部位于大阪府堺市。在德国（慕尼黑）和韩国（首尔）设有合作伙伴，总部配有负责中国业务的员工",
+      "rev": "营业收入约15亿日元（公司公布）",
+      "prod": "电子材料专业商社。钪方面，经营Sc金属、氧化Sc（包括蒸镀材料）、氯化Sc（包括无水物）、氟化Sc、硝酸Sc、草酸Sc、硫酸Sc、氮化Sc、Al-Sc合金（锭和粉末）、Mg-Sc合金、Al-Sc靶材和Sc靶材，以及电弧增材制造（WAAM）用焊丝。此外还经营合作伙伴的稀土金属、高纯度稀土金属、稀土合金、稀土氟化物、稀土金属靶材，以及SiC·GaN·AlN晶圆和溅射靶材等",
+      "pos": "将少量、特殊规格的电子材料对接给日本国内外制造商和用户的专业商社（自身不生产）。进出口约一半为与中国的交易，在通过工厂参观等方式确认后推荐中国材料制造商。也擅长向中国半导体用户销售",
+      "def": "Al-Sc合金可提高轻质铝的强度，用于航空航天零部件和体育用品。氧化Sc用于金属卤化物灯、UV检测器用特殊光学涂层（0.25〜5.0μm）、核反应堆中子过滤器、SOFC电解质和陶瓷添加材料。未确认直接向国防交付",
+      "chn": "进出口约一半为与中国的交易（公司公布）。含Sc材料的制造国和进口来源构成未披露"
     },
     "seed-36": {
       "name": "Furuya Metal（フルヤ金属）",
@@ -459,15 +458,15 @@
     },
     "seed-44": {
       "name": "JX金属",
-      "own": "东京证券交易所Prime(5016)。AlSc溅射靶材为薄膜材料事业。YAG陶瓷的担当事业部、制造基地、子公司为官方公开资料在未披露。",
+      "src": "https://www.jx-nmm.com/products/development/yag/ ／ https://www.jx-nmm.com/products/sputtering/alsc/ ／ https://www.jx-nmm.com/company/industry/thin_film/ ／ https://www.jx-nmm.com/newsrelease/2025/10/14/upload_files/6019045_01_20251014_01.pdf ／ https://www2.jpx.co.jp/disc/50160/140120260510521173.pdf ／ https://www.jx-kinzokushoji.com/product/specialty/handling.html ／ https://www.marubeni.com/jp/news/2025/info/00037.html ／ https://s1.q4cdn.com/960380961/files/doc_news/Tronox-Announces-Signing-of-a-Cooperation-and-Investment-Agreement-with-JX-Advanced-Metals-to-Advance-Rare-Earth-Strategy-2026.pdf",
+      "own": "东京证券交易所Prime(5016)。稀有金属·稀土的商社职能由集团内的JX金属商事负责。AlSc溅射靶材为薄膜材料事业。YAG陶瓷的担当事业部、制造基地、子公司为官方公开资料在未披露。",
       "rev": "合并营业收入8,846亿日元（2026年3月财年） / YAG陶瓷事业营收未披露（开发品）",
-      "prod": "Nd:YAG、Yb:YAG等的透明YAG陶瓷（最大6英寸·高均质·高濃度掺杂）。 / 低氧AlSc合金溅射靶材（开发品·AlScN压电膜·BAW/RF滤波器用）。",
+      "prod": "集团内的JX金属商事经营Y·Sc·Sm·Tb·Dy的金属、氧化物和盐类（氯化物、硝酸盐、氟化物、醋酸盐等）（包括其他制造商的产品）。 / 作为战略合作伙伴与丸红共同参与澳大利亚RZ Resources的Copi矿砂矿山（含稀土原料独居石）的开发（2025年6月）。 / 与美国Tronox开始对西澳大利亚的分解·浸出厂和美国的冶炼厂进行事业化调查（2026年9月，Nd·Pr·Dy·Tb·Sm·Gd·Y的氧化物最多年产1万吨，调查计划于2027年完成）。 / Nd:YAG、Yb:YAG等的透明YAG陶瓷（最大6英寸·高均质·高濃度掺杂）。 / 低氧AlSc合金溅射靶材（开发品·AlScN压电膜·BAW/RF滤波器用）。",
       "pos": "YAG沿用陶瓷原料粉体的处理与烧结技术。AlSc靶材由薄膜材料事业部运用高纯度化、合金化和组织控制技术开发。结构用Al-Sc合金材的制造与加工未能在公开信息中确认。",
       "def": "与EX-Fusion共同开发激光核聚变相关技术。连接到高功率激光、空间感知等领域。国防供货未披露。/ 射频滤波器可转用于雷达和卫星通信，但公司用途以移动通信终端为主。",
-      "chn": "Y、Sc原料的采购国和中国占比未披露。AlSc靶材尚处开发阶段，Sc原料来源、量产基地和认证情况也未披露。",
+      "chn": "Y、Sc原料的采购国和中国占比未披露。AlSc靶材尚处开发阶段，Sc原料来源、量产基地和认证情况也未披露。 / 正与Tronox研究在中国以外（澳大利亚·美国）建立稀土冶炼。",
       "bom": "明确将YAG（Y₃Al₅O₁₂）列为产品。/ 官网列有AlSc靶材。",
       "gap": "需确认Y₂O₃的原产国、非中国供应比例、库存、YAG量产产能与认证客户。 / 需确认AlSc量产开始、单独份额、航空航天、国防客户、Sc原产国。",
-      "src": "https://www.jx-nmm.com/products/development/yag/ ／ https://www.jx-nmm.com/products/sputtering/alsc/ ／ https://www.jx-nmm.com/company/industry/thin_film/ ／ https://www.jx-nmm.com/newsrelease/2025/10/14/upload_files/6019045_01_20251014_01.pdf ／ https://www2.jpx.co.jp/disc/50160/140120260510521173.pdf",
       "note": "横跨Stage 03“晶体（YAG、SAM）、陶瓷与前驱体”“Al-Sc中间合金（结构材、半导体）”以及Stage 04“固体激光振荡器（YAG）”“薄膜与溅射靶材”。中间合金的分类依据是AlSc靶材用合金的配制与加工能力，并不意味着具有航空结构用Al-Sc材的业绩。"
     },
     "seed-45": {
@@ -2746,6 +2745,56 @@
       "chn": "通过推力矢量控制等执行器的电机（钕磁体、钐钴磁体）涉及Dy、Tb、Sm，通过电子设备中的MLCC等涉及Y（一般构成）。与UACJ、JAXA共同开发Al–Sc合金增材制造的火箭部件，涉及Sc。部件采购来源及原料对华依赖比例未披露。",
       "note": "2026-11-22：在火箭与发射调查中新增收录。作为事业单位（防卫与航天板块航天事业部）的卡片，而非三菱重工业整体。高功率激光为同一板块的另一张卡片。",
       "src": "https://www.mhi.com/jp/news/24092502.html ／ https://www.mhi.com/jp/business/products-services/space-defense/rocket-engines-testing ／ https://www.mhi.com/jp/company/location/nagoyaaerow ／ https://www.mhi.com/jp/business/products-services/space-defense/launch-service/past-missions ／ https://scienceportal.jst.go.jp/stories/20260612_s01/ ／ https://scienceportal.jst.go.jp/newsflash/20260812_n01/ ／ https://www.aviationwire.jp/?p=343464"
+    },
+    "trade-sojitz": {
+      "name": "双日",
+      "src": "https://monoist.itmedia.co.jp/mn/articles/2303/20/news014.html ／ https://www.logi-today.com/924215 ／ https://www.mining.com/web/japans-sojitz-to-expand-australian-rare-earth-imports-as-partner-broadens-product-lineup ／ https://www.newsweekjapan.jp/articles/-/338649",
+      "own": "东京证券交易所Prime（2768）。通过与JOGMEC共同出资的日澳稀土（JARE）向澳大利亚莱纳斯（Lynas）出资",
+      "rev": "合并收益2兆7,574亿日元（2026年3月财年，IFRS）。稀土业务的营收未披露",
+      "prod": "将莱纳斯在澳大利亚开采、在马来西亚分离精炼的重稀土（Dy·Tb）进口至日本（2025年10月开始）。Sm计划于2026年4〜6月、Y计划于2027年下半年以后开始进口（Lu·Gd也在对象之内）",
+      "pos": "综合商社（自身不生产稀土）。从中国以外向日本供应重稀土的主要渠道。确保莱纳斯Dy·Tb最多65%面向日本（相当于日本国内需求的约3成），并在2026年续签合同时将中重稀土的对日供应扩大至最多75%",
+      "def": "通过使用Dy·Tb的耐热磁体，连接航空航天用电机和执行器的上游（未确认直接向国防交付）",
+      "chn": "中国以外的供应源（澳大利亚开采、马来西亚分离精炼），起到降低对华依赖的作用"
+    },
+    "trade-sumitomo-corp": {
+      "name": "住友商事",
+      "src": "https://www.mining.com/?p=1208546 ／ https://www.miningweekly.com/article/ucore-sends-commercial-grade-dysprosium-samples-for-offtaker-evaluation-2026-07-07 ／ https://www.jetro.go.jp/biznews/2023/02/1860468e20fe59c4.html ／ https://www.sumitomocorp.com/en/jp/news/release/2012/group/20121105_2",
+      "own": "东京证券交易所Prime（8053）。北美业务由美洲住友商事负责",
+      "rev": "合并收益7兆3,373亿日元（2026年3月财年，IFRS）。稀土业务的营收未披露",
+      "prod": "面向日本销售美国Ucore分离精炼的中重稀土（Dy等）（2026年6月签订合作协议，开始供应时间未公布）。美国MP Materials稀土（Nd·Pr等）的日本独家销售代理（2023年2月）。在哈萨克斯坦设立合资企业（2012年工厂投产）",
+      "pos": "综合商社（自身不生产稀土）。将在北美分离精炼的中重稀土对接给日本磁体制造商的销售窗口。Ucore于2026年7月发运了纯度99.9%的Dy氧化物供评估",
+      "def": "通过使用Dy的耐热磁体，连接电机、执行器及国防电子元器件的上游（未确认直接向国防交付）",
+      "chn": "开拓中国以外的供应源（在美国·加拿大分离精炼）"
+    },
+    "recycle-mitsubishi-materials": {
+      "name": "三菱综合材料",
+      "src": "https://www.nippon.com/en/news/yjj2026033100834 ／ https://resource-recycling.com/e-scrap/2026/03/31/reelement-mitsubishi-partner-on-rare-earth-supply-chains/ ／ https://www.meti.go.jp/policy/recycle/main/admin_info/committee/a/15/hairi15_04.pdf",
+      "own": "东京证券交易所Prime（5711）",
+      "rev": "稀土回收业务的营收未披露",
+      "prod": "向从废旧磁体和电池中回收稀土的美国ReElement Technologies出资（2026年3月签署备忘录），并研究在日本开展合作回收业务（开始时间未定）。开展了从废旧空调压缩机中回收钕磁体的验证（压缩机约2.5万台，磁体约2吨）",
+      "pos": "日本国内有色金属冶炼和金属回收的大型企业。与ReElement的合作是日美首脑同意支持的13个日美企业项目之一",
+      "def": "可能通过含再生Dy·Tb的磁体原料，连接电机和执行器的上游（未确认直接向国防交付）",
+      "chn": "旨在确保不依赖中国的再生原料（废旧磁体）"
+    },
+    "trade-toyota-tsusho": {
+      "name": "丰田通商（Toyota Tsusho Material）",
+      "src": "https://www.toyota-tsusho.com/press/detail/170324_003923.html ／ https://www.toyota-tsusho.com/press/detail/260318_006804.html ／ https://www.toyota-tsusho.com/press/detail/260730_006883.html ／ https://www.toyotsumaterial.co.jp/business/trading/",
+      "own": "东京证券交易所Prime（8015）。稀土交易由全资子公司Toyota Tsusho Material（名古屋市，2017年吸收合并了丰通稀土）负责",
+      "rev": "合并收益11兆5,619亿日元（2026年3月财年，IFRS）。稀土业务的营收未披露",
+      "prod": "锂和稀土的采购与供应。从丰田通商集团投资开发的生产基地和自主开拓的供应商处采购，除面向EV电池和电机外，还面向玻璃·陶瓷、建筑建材、医疗等用途，向日本国内外（中国·韩国·欧洲·东南亚等）供应。与JOGMEC共同参与纳米比亚（Lofdal）重稀土（Dy·Tb等）的勘探与开发（2026年7月成立项目公司，计划在2026财年内作出事业化最终决定）",
+      "pos": "综合商社（自身不生产稀土）。负责汽车产业的原料和零部件采购，正在加强EV·HEV电机磁体和电池所用稀土的销售",
+      "def": "通过使用Dy·Tb·Sm的磁体原料，连接电机和执行器的上游（未确认直接向国防交付）",
+      "chn": "采购来源国的构成未披露。在中国以外，参与纳米比亚的重稀土开发"
+    },
+    "trade-marubeni": {
+      "name": "丸红",
+      "src": "https://marubeni-tetsugenmetals.com/product/minerals ／ https://www.marubeni.com/jp/news/2025/info/00037.html ／ https://www.mining-technology.com/news/marubeni-invests-australian-critical-minerals/",
+      "own": "东京证券交易所Prime（8002）。稀土的进口与销售由子公司丸红铁源金属（Marubeni Tetsugen Metals）金属矿产第二部负责",
+      "rev": "合并收益8兆2,658亿日元（2026年3月财年，IFRS）。稀土业务的营收未披露",
+      "prod": "丸红铁源金属的金属矿产第二部将稀土与铬矿石、钨一同进口和销售（进口来源为中国等，用作电子元件、合金铁等的原材料，元素和形态的构成未披露）。向澳大利亚RZ Resources拥有100%权益的新南威尔士州Copi矿砂矿山和昆士兰州矿物处理厂的开发调查出资1,500万澳元（2025年11月）。若确认事业可行，将拥有所产产品（金红石、钛铁矿、锆英石，以及永磁体用稀土原料独居石等）的销售权和取得最多5%权益的权利。与JX金属三方共同推进事业性评估和环境影响评估",
+      "pos": "综合商社（自身不生产稀土）。稀土的销售窗口是子公司丸红铁源金属，母公司通过资源投资，致力于构建涵盖中游和下游的供应链",
+      "def": "通过稀土原料，连接电子元件和永磁体的上游（未确认直接向国防交付）",
+      "chn": "丸红铁源金属的稀土从中国等进口。澳大利亚RZ Resources的项目是开发中国以外的供应源"
     }
   },
   "stages": {

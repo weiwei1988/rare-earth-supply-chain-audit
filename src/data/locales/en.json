@@ -753,21 +753,21 @@
     },
     "seed-2": {
       "name": "Santoku (a Proterial Magnetics subsidiary)",
-      "src": "https://www.santoku-corp.co.jp/news/20260701_1.html ／ https://www.santoku-corp.co.jp/company/about.html ／ https://www.santoku-corp.co.jp/business/jisyaku.html ／ https://www.dbj.jp/topics/branch_news/2016/files/0000024934_file1.pdf",
+      "src": "https://www.santoku-corp.co.jp/news/20260701_1.html ／ https://www.santoku-corp.co.jp/company/about.html ／ https://www.santoku-corp.co.jp/business/jisyaku.html ／ https://www.dbj.jp/topics/branch_news/2016/files/0000024934_file1.pdf ／ https://www.nedo.go.jp/content/800058551.pdf",
       "own": "Privately held subsidiary of Proterial Magnetics (transferred on July 1, 2026)",
       "rev": "Approximately JPY 23.9 billion (fiscal year ended March 2018)",
       "prod": "Nd magnet alloys, Sm magnet alloys, high-purity rare-earth metals, and magnet recycling, samarium magnet powders and bonded-magnet compounds",
-      "pos": "Domestic share of 25% in neodymium magnet alloys; the only operator in Japan recycling solid scrap and grinding powder from magnet manufacturing (DBJ release, December 8, 2016).",
+      "pos": "Domestic share of 25% in neodymium magnet alloys; the only operator in Japan recycling solid scrap and grinding powder from magnet manufacturing (DBJ release, December 8, 2016). Serves as sub-project leader in a government development program (FY2023–2027) for high-precision separation of Dy and Tb and a new electrolytic reduction method.",
       "def": "Upstream of high-performance magnet manufacturers; a key node in domestic circularity and recycling",
       "chn": "High. Verify Dy/Tb/Sm feedstock, routes through Chinese joint ventures, and export licenses.",
       "note": "The official corporate name is Santoku Corporation. In an intragroup reorganization on July 1, 2026, it moved from Proterial, Ltd. to become a subsidiary of Proterial Magnetics, Ltd. Included as a legal entity separate from Proterial itself. / The company states that it makes samarium magnet material for both sintered and bonded magnets, and that the bonded-magnet line runs from alloy to finished product in house / DBJ’s December 8, 2016 financing release highlights numerous patents for rare-earth metal and alloy production, licenses to alloy manufacturers in Japan and abroad, and the independently developed magnesium–lithium alloy Sanmaria."
     },
     "seed-3": {
       "name": "Shin-Etsu Chemical",
-      "src": "https://www.rare-earth.jp/product.html ／ https://www.shinetsu.co.jp/sec/takefu/ ／ https://www.shinetsu-rare-earth-magnet.jp/ ／ https://www.shinetsu.co.jp/en/news/news-release/shin-etsu-chemical-to-set-up-a-base-in-china-to-manufacture-magnet-alloys-for-rare-earth-magnets/ ／ https://www.shinetsu.co.jp/en/news/news-release/shin-etsu-chemical-to-double-its-production-capacity-of-rare-earth-magnets-in-vietnam/ ／ https://www.shinetsu.co.jp/wp-content/uploads/2025/07/20260428_con_J.pdf ／ https://www.jiji.com/jc/article?k=2026061100578&g=eco ／ https://www.fukuishimbun.co.jp/articles/-/2623075 ／ https://xtech.nikkei.com/atcl/nxt/mag/nmc/18/00012/00279/ ／ https://www.shinetsu.co.jp/en/sustainability/esg_environment/resource_saving/ ／ https://patents.google.com/patent/JP5276640B2/ja ／ https://www.microsi.com/?p=11285",
+      "src": "https://www.rare-earth.jp/product.html ／ https://www.shinetsu.co.jp/sec/takefu/ ／ https://www.shinetsu-rare-earth-magnet.jp/ ／ https://www.shinetsu.co.jp/en/news/news-release/shin-etsu-chemical-to-set-up-a-base-in-china-to-manufacture-magnet-alloys-for-rare-earth-magnets/ ／ https://www.shinetsu.co.jp/en/news/news-release/shin-etsu-chemical-to-double-its-production-capacity-of-rare-earth-magnets-in-vietnam/ ／ https://www.shinetsu.co.jp/wp-content/uploads/2025/07/20260428_con_J.pdf ／ https://www.jiji.com/jc/article?k=2026061100578&g=eco ／ https://www.fukuishimbun.co.jp/articles/-/2623075 ／ https://xtech.nikkei.com/atcl/nxt/mag/nmc/18/00012/00279/ ／ https://www.shinetsu.co.jp/en/sustainability/esg_environment/resource_saving/ ／ https://patents.google.com/patent/JP5276640B2/ja ／ https://www.microsi.com/?p=11285 ／ https://www.mitsubishielectric.co.jp/ja/pr/2026/0602_co/ ／ https://www.hitachi.com/ja-jp/press/articles/2026/04/0414/",
       "own": "Listed company / Shin-Etsu Chemical Co., Ltd. (Tokyo Stock Exchange Prime Market, securities code 4063). Rare-earth separation and refining and magnet production are handled at the Takefu Plant in Echizen, Fukui; magnet alloys at Shin-Etsu (Changting) Technology in Fujian, China, with annual capacity of 3,000 tonnes; and separation and refining and sintered magnets at Shin-Etsu Magnetic Materials Vietnam in Haiphong, with annual magnet capacity of 2,200 tonnes.",
       "rev": "Consolidated net sales: JPY 2,573.9 billion, including JPY 1,015.7 billion from Electronic Materials (fiscal year ended March 2026). Rare-earth magnets are included in the Electronic Materials business.",
-      "prod": "Rare-earth separation and refining: oxides at 3N to 6N purity, from fine powders measuring several tens of nanometers to large-particle QU and PQ grades for thermal spraying, as well as hydroxides, fluorides, and composite oxides; Y₂O₃ and YOF spray materials for plasma-resistant coatings; N Series neodymium magnets, including high-coercivity grades that reduce Dy and Tb through grain-boundary diffusion; R Series samarium magnets (Sm₂Co₁₇); magnet alloys; and recycling of magnet grinding swarf and end-of-life HDDs and motors; Faraday rotators and optical isolators (for telecom wavelengths and for 1 µm-band high-power fiber lasers)",
+      "prod": "Rare-earth separation and refining: oxides at 3N to 6N purity, from fine powders measuring several tens of nanometers to large-particle QU and PQ grades for thermal spraying, as well as hydroxides, fluorides, and composite oxides; Y₂O₃ and YOF spray materials for plasma-resistant coatings; N Series neodymium magnets, including high-coercivity grades that reduce Dy and Tb through grain-boundary diffusion; R Series samarium magnets (Sm₂Co₁₇); magnet alloys; and recycling of magnet grinding swarf and end-of-life HDDs and motors; Faraday rotators and optical isolators (for telecom wavelengths and for 1 µm-band high-power fiber lasers). Since June 2026, with Mitsubishi Electric and Eco Advance, separating, refining and recycling magnets from used household air conditioners (about 35% of the rare earths Mitsubishi Electric uses in household air conditioners made in Japan). In April 2026, began recovering and recycling magnets from commercial air-conditioner compressors with Daikin Industries, Hitachi and Tokyo Eco Recycle (full operation scheduled for 2027)",
       "pos": "One of the few Japanese companies integrated from rare-earth separation and refining through alloys and magnets, with magnet production capacity among Japan's largest. It mass-produced Sm₂Co₁₇ magnets ahead of competitors; they are used in high-temperature and space applications. In June 2026, it announced its first new separation and refining plant in 18 years, to be built in Fukui Prefecture with an investment of approximately JPY 35 billion, including JPY 17.5 billion in government subsidies, to strengthen domestic smelting capacity. In Vietnam, it integrates separation and refining with sintered-magnet production.",
       "def": "Heat-resistant Sm magnets are used in aerospace applications; Y₂O₃ spray materials are used for plasma-resistant coatings in semiconductor manufacturing equipment; and magnets connect to motors, actuators, and defense-electronics components. Direct deliveries to defense customers are not disclosed.",
       "chn": "Some magnet alloys are manufactured in Fujian, China. Dependence on China is high for heavy rare earths such as Dy and Tb. The company is advancing recovery from grinding swarf, which accounts for approximately 20% of magnet processing, and from end-of-life HDDs and motors, while securing non-Chinese feedstock. Company-specific consumption volumes and suppliers are not disclosed.",
@@ -818,11 +818,11 @@
     },
     "seed-8": {
       "name": "Sumitomo Metal Mining / Sumiko Kunitomi Denshi",
-      "src": "https://www.smm.co.jp/business/refining/products/scandium/",
+      "src": "https://www.smm.co.jp/business/refining/products/scandium/ ／ https://www2.jpx.co.jp/disc/57130/140120160428470793.pdf ／ https://biz-journal.jp/economy/post_394881.html",
       "own": "Sumitomo Metal Mining and its wholly owned subsidiary Sumiko Kunitomi Denshi",
       "rev": "Parent company exceeds JPY 100 billion / subsidiary revenue not disclosed",
-      "prod": "High-purity Sc₂O₃ from Philippine intermediate feedstock, Wellmax SmFeN magnetic powder, and compounds for bonded magnets",
-      "pos": "Combines a core domestic source of non-Chinese Sc supply and Japan's sole SmFeN production site within one group",
+      "prod": "High-purity Sc₂O₃ made from intermediates recovered at nickel smelting in the Philippines (Coral Bay Nickel) and finished at the Harima Plant (a plan to increase output for fuel cells by about 20% was reported in May 2026), Wellmax SmFeN magnetic powder, and compounds for bonded magnets",
+      "pos": "Combines a core domestic source of non-Chinese Sc supply and Japan's sole SmFeN production site within one group. Sc is recovered as a by-product of nickel smelting; the company decided to commercialize it in 2016 and has a long-term sales contract with a US company for scandium oxide for fuel cells",
       "def": "SOFCs, Al-Sc aerospace alloys, laser and electronic materials, and Dy-free magnets",
       "chn": "Low to medium for Sc, as an alternative supply route from the Philippines to Japan; high for Sm. Verify HPAL operating rates, concentration of refining sites, and Sm feedstock.",
       "note": "Combined the parent company's Sc business and the manufacturing subsidiary's Sm business in one row."
@@ -1078,25 +1078,24 @@
     },
     "seed-34": {
       "name": "Iwatani Corporation",
-      "src": "https://www.iwatani.co.jp/jpn/business/material/resources-advanced/products/re/",
+      "src": "https://www.iwatani.co.jp/jpn/business/material/resources-advanced/products/re/ ／ https://www.meti.go.jp/press/2024/03/20250317001/20250317001.html",
       "own": "Tokyo Stock Exchange Prime Market (8088)",
-      "rev": "Exceeds JPY 100 billion (exception)",
-      "prod": "Procurement of rare-earth compounds including Sc₂O₃, with domestic grinding and quality assurance",
-      "pos": "A Sc distribution node combining trading functions with domestic processing and quality assurance",
-      "def": "Feedstock supply for ScSZ, single crystals, Al-Sc targets, and aerospace and electronic materials",
-      "chn": "High. Verify supplying countries and manufacturers for Sc₂O₃, country of origin before domestic processing, and Chinese export licenses.",
+      "rev": "Consolidated net sales: JPY 908.5 billion (fiscal year ended March 2026). Revenue from the rare-earth business is not disclosed",
+      "prod": "Procurement of all types of rare-earth oxides including Sc₂O₃, Y₂O₃ and Sm₂O₃, with domestic grinding and quality assurance. Y₂O₃ is offered as a general grade (5N) as well as fine and nano-sized grades (sintering aids and additives for electronic components), high-BET grades (sintering aids for nitride ceramics and additives for dielectric ceramics) and granulated grades, with fine grades and others finished in Japan. Rare-earth compounds such as yttrium fluoride. Procurement and supply of rare-earth metals (terbium metal, dysprosium-iron alloy and others). Long-term procurement of heavy rare earth (Dy and Tb) oxides from Caremag of France through Japan France Rare Earths, co-owned with JOGMEC (production scheduled to start in FY2027)",
+      "pos": "A trading company with multiple sources that supplies all types of rare-earth oxides, from light to medium and heavy rare earths (Y, Dy, Tb, Sc and others), as well as rare-earth metals and compounds (it does not manufacture rare earths itself but procures and supplies them). It has domestic grinding and quality-assurance capability for oxides. For Dy and Tb, it holds a long-term supply contract equivalent to about 20% of Japan's future demand",
+      "def": "Supplies rare-earth oxides, metals and compounds as feedstock. Y₂O₃ is used as a sintering aid for ceramics, an additive for dielectrics (MLCCs) and in thermal spraying; Sc₂O₃ in ScSZ, single crystals and Al-Sc targets; and terbium metal and dysprosium-iron alloy in rare-earth magnets, connecting upstream to aerospace and defense electronic components and motors. Direct defense deliveries not confirmed",
+      "chn": "Many products are made overseas and finished and quality-assured in Japan. The breakdown of sources by country and company is not disclosed. Japan's imports of Y, Dy and Tb depend heavily on China. The company has multiple sources and plans to procure Dy and Tb from outside China (separated and refined in France from recycled magnets and ore) from FY2027",
       "note": "Company-specific Sc procurement shares are not disclosed."
     },
     "seed-35": {
       "name": "O.S. Tech",
-      "src": "https://www.ostech.co.jp/products/special_raremetal/scandium/",
-      "own": "Privately held",
-      "rev": "Small scale; estimated to fall within the screening threshold",
-      "prod": "Supply of specialty rare metals for Sc metal, scandium oxide, and Al-Sc applications",
-      "pos": "An import and distribution node for small volumes and specialty specifications",
-      "def": "Aerospace Al alloys, specialty optical coatings, nuclear-reactor applications, and R&D",
-      "chn": "High. Verify manufacturing country, importer, certificates of origin, inventory, and re-export controls.",
-      "note": "Mass-production capacity and depth of domestic processing require verification."
+      "src": "https://www.ostech.co.jp/products/special_raremetal/scandium/ ／ https://www.ostech.co.jp/products/special_raremetal/rare_earth/ ／ https://www.ostech.co.jp/company/ ／ https://www.ostech.co.jp/",
+      "own": "Privately held. Established October 1992 with capital of JPY 30 million; headquartered in Sakai, Osaka. Has partners in Germany (Munich) and South Korea (Seoul) and staff at its head office dedicated to China",
+      "rev": "Net sales: about JPY 1.5 billion (company disclosure)",
+      "prod": "Specialized trading company for electronic materials. For scandium, it handles Sc metal, scandium oxide (including evaporation material), scandium chloride (including anhydrous), fluoride, nitrate, oxalate, sulfate and nitride, Al-Sc alloy (ingot and powder), Mg-Sc alloy, Al-Sc and Sc targets, and wire for wire arc additive manufacturing (WAAM). It also handles partners' rare-earth metals, high-purity rare-earth metals, rare-earth alloys, rare-earth fluorides and rare-earth metal targets, as well as SiC, GaN and AlN wafers and sputtering targets",
+      "pos": "A specialized trading company (does not manufacture itself) that connects makers and users of small-volume, special-specification electronic materials in Japan and abroad. About half of its imports and exports are with China, and it recommends Chinese material makers after checking them through factory visits and other means. It is also strong in sales to Chinese semiconductor users",
+      "def": "Al-Sc alloy raises the strength of lightweight aluminum and is used in aerospace parts and sporting goods. Scandium oxide is used in metal halide lamps, specialty optical coatings for UV detectors (0.25–5.0 µm), neutron filters for nuclear reactors, SOFC electrolytes and ceramic additives. Direct defense deliveries not confirmed",
+      "chn": "About half of its imports and exports are with China (company disclosure). The breakdown of manufacturing countries and import sources for Sc-containing materials is not disclosed"
     },
     "seed-36": {
       "name": "Furuya Metal",
@@ -1189,13 +1188,13 @@
     },
     "seed-44": {
       "name": "JX Advanced Metals",
-      "src": "https://www.jx-nmm.com/products/development/yag/ ／ https://www.jx-nmm.com/products/sputtering/alsc/ ／ https://www.jx-nmm.com/company/industry/thin_film/ ／ https://www.jx-nmm.com/newsrelease/2025/10/14/upload_files/6019045_01_20251014_01.pdf ／ https://www2.jpx.co.jp/disc/50160/140120260510521173.pdf",
-      "own": "Tokyo Stock Exchange Prime Market (5016). AlSc sputtering targets are handled by the Thin Film Materials business. Official public materials do not disclose the division, manufacturing site, or subsidiary responsible for YAG ceramics.",
+      "src": "https://www.jx-nmm.com/products/development/yag/ ／ https://www.jx-nmm.com/products/sputtering/alsc/ ／ https://www.jx-nmm.com/company/industry/thin_film/ ／ https://www.jx-nmm.com/newsrelease/2025/10/14/upload_files/6019045_01_20251014_01.pdf ／ https://www2.jpx.co.jp/disc/50160/140120260510521173.pdf ／ https://www.jx-kinzokushoji.com/product/specialty/handling.html ／ https://www.marubeni.com/jp/news/2025/info/00037.html ／ https://s1.q4cdn.com/960380961/files/doc_news/Tronox-Announces-Signing-of-a-Cooperation-and-Investment-Agreement-with-JX-Advanced-Metals-to-Advance-Rare-Earth-Strategy-2026.pdf",
+      "own": "Tokyo Stock Exchange Prime Market (5016). Its rare-metal and rare-earth trading function is handled by group company JX Metals Trading. AlSc sputtering targets are handled by the Thin Film Materials business. Official public materials do not disclose the division, manufacturing site, or subsidiary responsible for YAG ceramics.",
       "rev": "Consolidated net sales: JPY 884.6 billion (fiscal year ended March 2026) / YAG ceramics revenue not disclosed because the product is under development",
-      "prod": "Transparent YAG ceramics, including Nd:YAG and Yb:YAG, up to 6 inches with high homogeneity and high dopant concentrations. / Low-oxygen AlSc-alloy sputtering targets under development for AlScN piezoelectric films and BAW/RF filters.",
+      "prod": "Group company JX Metals Trading handles metals, oxides and salts (chlorides, nitrates, fluorides, acetates and others) of Y, Sc, Sm, Tb and Dy (including other makers' products). / Participates with Marubeni as a strategic partner in developing the Copi mineral sands mine of RZ Resources in Australia, which includes monazite, a rare-earth feedstock (June 2025). / Began a feasibility study with Tronox of the US for a cracking and leaching plant in Western Australia and a refinery in the US (September 2026; up to 10,000 t a year of Nd, Pr, Dy, Tb, Sm, Gd and Y oxides; the study is scheduled to be completed in 2027). / Transparent YAG ceramics, including Nd:YAG and Yb:YAG, up to 6 inches with high homogeneity and high dopant concentrations. / Low-oxygen AlSc-alloy sputtering targets under development for AlScN piezoelectric films and BAW/RF filters.",
       "pos": "The YAG product applies ceramic-feedstock powder-handling and sintering technologies. The Thin Film Materials business developed the AlSc target using high-purity refining, alloying, and microstructure-control technologies. Public information does not verify manufacture or processing of structural Al-Sc alloy materials.",
       "def": "Joint development with EX-Fusion for laser fusion; connects to high-power lasers and space sensing. Defense deliveries are not disclosed. / RF filters are potentially applicable to radar and satellite communications, although the company's stated applications focus on mobile communications terminals.",
-      "chn": "Procurement countries and China shares for Y and Sc feedstock are not disclosed. The AlSc target is under development, and the Sc source, mass-production site, and qualification status are also undisclosed.",
+      "chn": "Procurement countries and China shares for Y and Sc feedstock are not disclosed. The AlSc target is under development, and the Sc source, mass-production site, and qualification status are also undisclosed. / Studying with Tronox the launch of rare-earth refining outside China (Australia and the US).",
       "bom": "YAG (Y₃Al₅O₁₂) is explicitly identified as a product. / AlSc targets are listed in official materials.",
       "gap": "Verify the country of origin of Y₂O₃, the non-Chinese supply share, inventory, YAG mass-production capacity, and qualified customers. / Verify the start of AlSc mass production, standalone market share, aerospace and defense customers, and the country of origin of Sc.",
       "note": "Spans Stage 03 'crystals (YAG and SAM), ceramics, and precursors' and 'Al-Sc master alloys (structural materials and semiconductors),' and Stage 04 'solid-state laser oscillators (YAG)' and 'thin films and sputtering targets.' The master-alloy classification is based on the capability to prepare and process alloys for AlSc targets and does not indicate a track record in aerospace structural Al-Sc materials."
@@ -2746,6 +2745,56 @@
       "chn": "Touches Dy, Tb and Sm through actuator motors such as those for thrust vector control (NdFeB and SmCo magnets), and Y through MLCCs and other electronics (typical configuration). Touches Sc through rocket parts made by additive manufacturing of Al–Sc alloy, co-developed with UACJ and JAXA. Component suppliers and China’s share of raw materials are not disclosed.",
       "note": "2026-11-22: Newly added through research on rockets and launch. Recorded as a business-unit card (Space Systems Division of the Defense & Space segment) rather than for Mitsubishi Heavy Industries as a whole. High-power lasers are covered by a separate card in the same segment.",
       "src": "https://www.mhi.com/jp/news/24092502.html ／ https://www.mhi.com/jp/business/products-services/space-defense/rocket-engines-testing ／ https://www.mhi.com/jp/company/location/nagoyaaerow ／ https://www.mhi.com/jp/business/products-services/space-defense/launch-service/past-missions ／ https://scienceportal.jst.go.jp/stories/20260612_s01/ ／ https://scienceportal.jst.go.jp/newsflash/20260812_n01/ ／ https://www.aviationwire.jp/?p=343464"
+    },
+    "trade-sojitz": {
+      "name": "Sojitz Corporation",
+      "src": "https://monoist.itmedia.co.jp/mn/articles/2303/20/news014.html ／ https://www.logi-today.com/924215 ／ https://www.mining.com/web/japans-sojitz-to-expand-australian-rare-earth-imports-as-partner-broadens-product-lineup ／ https://www.newsweekjapan.jp/articles/-/338649",
+      "own": "Tokyo Stock Exchange Prime Market (2768). Invests in Lynas of Australia through Japan Australia Rare Earths (JARE), co-owned with JOGMEC",
+      "rev": "Consolidated revenue: JPY 2,757.4 billion (fiscal year ended March 2026, IFRS). Revenue from the rare-earth business is not disclosed",
+      "prod": "Imports into Japan of heavy rare earths (Dy and Tb) mined in Australia and separated and refined in Malaysia by Lynas (since October 2025). Imports of Sm are scheduled to start in April–June 2026 and of Y from the second half of 2027 onward (Lu and Gd are also covered)",
+      "pos": "General trading company (does not manufacture rare earths itself). A main route supplying Japan with heavy rare earths from outside China. Secured up to 65% of Lynas's Dy and Tb for Japan (about 30% of domestic demand), and widened this to up to 75% of medium and heavy rare earths when the contract was renewed in 2026",
+      "def": "Connects upstream to aerospace motors and actuators through heat-resistant magnets that use Dy and Tb (direct defense deliveries not confirmed)",
+      "chn": "A supply source outside China (mined in Australia, separated and refined in Malaysia), helping reduce dependence on China"
+    },
+    "trade-sumitomo-corp": {
+      "name": "Sumitomo Corporation",
+      "src": "https://www.mining.com/?p=1208546 ／ https://www.miningweekly.com/article/ucore-sends-commercial-grade-dysprosium-samples-for-offtaker-evaluation-2026-07-07 ／ https://www.jetro.go.jp/biznews/2023/02/1860468e20fe59c4.html ／ https://www.sumitomocorp.com/en/jp/news/release/2012/group/20121105_2",
+      "own": "Tokyo Stock Exchange Prime Market (8053). North American business is handled by Sumitomo Corporation of Americas",
+      "rev": "Consolidated revenue: JPY 7,337.3 billion (fiscal year ended March 2026, IFRS). Revenue from the rare-earth business is not disclosed",
+      "prod": "Sales in Japan of medium and heavy rare earths (Dy and others) separated and refined by Ucore of the US (cooperation agreement signed June 2026; supply start date not announced). Exclusive distributor in Japan for rare earths (Nd, Pr and others) from MP Materials of the US (February 2023). Joint venture in Kazakhstan (plant opened 2012)",
+      "pos": "General trading company (does not manufacture rare earths itself). A sales channel linking medium and heavy rare earths separated and refined in North America to Japanese magnet makers. Ucore shipped 99.9%-pure Dy oxide for evaluation in July 2026",
+      "def": "Connects upstream to motors, actuators and defense electronic components through heat-resistant magnets that use Dy (direct defense deliveries not confirmed)",
+      "chn": "Developing supply sources outside China (separated and refined in the US and Canada)"
+    },
+    "recycle-mitsubishi-materials": {
+      "name": "Mitsubishi Materials Corporation",
+      "src": "https://www.nippon.com/en/news/yjj2026033100834 ／ https://resource-recycling.com/e-scrap/2026/03/31/reelement-mitsubishi-partner-on-rare-earth-supply-chains/ ／ https://www.meti.go.jp/policy/recycle/main/admin_info/committee/a/15/hairi15_04.pdf",
+      "own": "Tokyo Stock Exchange Prime Market (5711)",
+      "rev": "Revenue from the rare-earth recycling business is not disclosed",
+      "prod": "Investment in ReElement Technologies of the US, which recovers rare earths from used magnets and batteries (memorandum signed March 2026), and study of a joint recycling business in Japan (start date undecided). Demonstration of recovering neodymium magnets from used air-conditioner compressors (about 25,000 compressors, about 2 t of magnets)",
+      "pos": "A major Japanese non-ferrous smelter and metal recycler. Its cooperation with ReElement is one of 13 Japan–US corporate projects that the two countries' leaders agreed to support",
+      "def": "May connect upstream to motors and actuators through magnet feedstock containing recycled Dy and Tb (direct defense deliveries not confirmed)",
+      "chn": "Aims to secure recycled feedstock (used magnets) that does not depend on China"
+    },
+    "trade-toyota-tsusho": {
+      "name": "Toyota Tsusho (Toyota Tsusho Material)",
+      "src": "https://www.toyota-tsusho.com/press/detail/170324_003923.html ／ https://www.toyota-tsusho.com/press/detail/260318_006804.html ／ https://www.toyota-tsusho.com/press/detail/260730_006883.html ／ https://www.toyotsumaterial.co.jp/business/trading/",
+      "own": "Tokyo Stock Exchange Prime Market (8015). Rare-earth trading is handled by its wholly owned subsidiary Toyota Tsusho Material (Nagoya), which absorbed Toyotsu Rare Earth in 2017",
+      "rev": "Consolidated revenue: JPY 11,561.9 billion (fiscal year ended March 2026, IFRS). Revenue from the rare-earth business is not disclosed",
+      "prod": "Procurement and supply of lithium and rare earths. Sources from production sites invested in and developed by the Toyota Tsusho group and from independently developed suppliers, and supplies customers in Japan and abroad (China, South Korea, Europe, Southeast Asia and elsewhere) for EV batteries and motors as well as glass and ceramics, construction materials and medical uses. Participates with JOGMEC in exploration and development of heavy rare earths (Dy, Tb and others) at Lofdal, Namibia (project company established July 2026; final investment decision expected within FY2026)",
+      "pos": "General trading company (does not manufacture rare earths itself). Handles raw-material and component procurement for the automotive industry and is strengthening sales of rare earths used in magnets for EV and HEV motors and in batteries",
+      "def": "Connects upstream to motors and actuators through feedstock for magnets that use Dy, Tb and Sm (direct defense deliveries not confirmed)",
+      "chn": "The breakdown of supplying countries is not disclosed. Outside China, it participates in heavy rare earth development in Namibia"
+    },
+    "trade-marubeni": {
+      "name": "Marubeni Corporation",
+      "src": "https://marubeni-tetsugenmetals.com/product/minerals ／ https://www.marubeni.com/jp/news/2025/info/00037.html ／ https://www.mining-technology.com/news/marubeni-invests-australian-critical-minerals/",
+      "own": "Tokyo Stock Exchange Prime Market (8002). Rare-earth imports and sales are handled by its subsidiary Marubeni Tetsugen Metals (Metal & Mineral Department II)",
+      "rev": "Consolidated revenue: JPY 8,265.8 billion (fiscal year ended March 2026, IFRS). Revenue from the rare-earth business is not disclosed",
+      "prod": "Marubeni Tetsugen Metals' Metal & Mineral Department II imports and sells rare earths together with chromium ore and tungsten (sourced from China and elsewhere, as feedstock for electronic components, ferroalloys and other uses; the breakdown by element and form is not disclosed). Contributed AUD 15 million (November 2025) to development studies for the Copi mineral sands mine in New South Wales and a mineral processing plant in Queensland, both 100% owned by RZ Resources of Australia. If feasibility is confirmed, it holds the right to sales rights for the products (rutile, ilmenite, zircon, and monazite, a rare-earth feedstock for permanent magnets) and to acquire an interest of up to 5%. Advances feasibility and environmental impact assessments together with JX Advanced Metals",
+      "pos": "General trading company (does not manufacture rare earths itself). Rare-earth sales are handled by its subsidiary Marubeni Tetsugen Metals, while the parent aims to build a supply chain extending to the midstream and downstream through resource investments",
+      "def": "Connects upstream to electronic components and permanent magnets through rare-earth feedstock (direct defense deliveries not confirmed)",
+      "chn": "Marubeni Tetsugen Metals' rare earths are imported from China and elsewhere. The RZ Resources project in Australia develops a supply source outside China"
     }
   },
   "stages": {

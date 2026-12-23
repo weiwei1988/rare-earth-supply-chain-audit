@@ -123,12 +123,12 @@
     "own": "プロテリアルマグネティクス子会社・非上場（2026年7月1日移行）",
     "rev": "約239億円（2018年3月期）",
     "prod": "Nd磁石合金、Sm磁石合金、高純度希土類金属、磁石リサイクル、サマリウム磁石の磁粉とボンド磁石用コンパウンド",
-    "pos": "ネオジム磁石合金の国内シェア25%。磁石製造時の固形屑・研磨粉リサイクル事業を国内で唯一実施（DBJ、2016年12月8日公表時点）",
+    "pos": "ネオジム磁石合金の国内シェア25%。磁石製造時の固形屑・研磨粉リサイクル事業を国内で唯一実施（DBJ、2016年12月8日公表時点）。Dy・Tb を高い精度で分離する技術と、新しい電解還元法の国の開発事業（2023〜2027年度）でサブプロジェクトリーダーを務める",
     "def": "高性能磁石メーカーの上流。国内循環・リサイクルの要",
     "chn": "高。Dy/Tb/Sm原料と中国JV経路、輸出許可を確認",
     "ev": "A",
     "exc": 0,
-    "src": "https://www.santoku-corp.co.jp/news/20260701_1.html ／ https://www.santoku-corp.co.jp/company/about.html ／ https://www.santoku-corp.co.jp/business/jisyaku.html ／ https://www.dbj.jp/topics/branch_news/2016/files/0000024934_file1.pdf",
+    "src": "https://www.santoku-corp.co.jp/news/20260701_1.html ／ https://www.santoku-corp.co.jp/company/about.html ／ https://www.santoku-corp.co.jp/business/jisyaku.html ／ https://www.dbj.jp/topics/branch_news/2016/files/0000024934_file1.pdf ／ https://www.nedo.go.jp/content/800058551.pdf",
     "note": "正式商号は株式会社三徳。2026年7月1日のグループ内再編で株式会社プロテリアルから株式会社プロテリアルマグネティクスの子会社へ移行。プロテリアル本体とは別法人として収録 ／ サマリウム磁石は焼結用とボンド磁石用の両方を製造し、ボンド磁石用は合金から製品まで一貫生産すると自社が明記 ／ DBJの2016年12月8日付融資リリースは、希土類金属・合金の製造に関する多数の特許、国内外の合金メーカーへのライセンス供与、独自開発のマグネシウム・リチウム合金「サンマリア」を紹介"
   },
   {
@@ -204,13 +204,13 @@
     ],
     "own": "上場企業 ／ 信越化学工業株式会社（東証プライム、証券コード4063）。希土類の分離・精製と磁石は武生工場（福井県越前市）、磁石合金は信越（長汀）テクノロジー（中国・福建省、年産3,000トン）、分離・精製と焼結磁石は信越マグネティック・マテリアルズ・ベトナム（ハイフォン、磁石は年産2,200トン）が担う",
     "rev": "連結売上高 2兆5,739億円、うち電子材料 1兆157億円（2026年3月期）。希土類磁石は電子材料事業に含む",
-    "prod": "希土類の分離・精製（酸化物は純度3N〜6N、数10nm の微粉から溶射用の大粒径粉 QU・PQ タイプまで、ほかに水酸化物・フッ化物・複合酸化物）、耐プラズマ皮膜用の Y₂O₃・YOF 溶射材料、ネオジム磁石 N シリーズ（粒界拡散で Dy・Tb を減らした高保磁力品）、サマリウム磁石 R シリーズ（Sm₂Co₁₇）、磁石合金、磁石の研削粉や使用済み HDD・モータからの再資源化、ファラデー回転子・光アイソレータ（通信波長用と、1μm 帯の高出力ファイバーレーザー用）",
+    "prod": "希土類の分離・精製（酸化物は純度3N〜6N、数10nm の微粉から溶射用の大粒径粉 QU・PQ タイプまで、ほかに水酸化物・フッ化物・複合酸化物）、耐プラズマ皮膜用の Y₂O₃・YOF 溶射材料、ネオジム磁石 N シリーズ（粒界拡散で Dy・Tb を減らした高保磁力品）、サマリウム磁石 R シリーズ（Sm₂Co₁₇）、磁石合金、磁石の研削粉や使用済み HDD・モータからの再資源化、ファラデー回転子・光アイソレータ（通信波長用と、1μm 帯の高出力ファイバーレーザー用）。2026年6月から三菱電機・エコアドバンスと、使用済み家庭用エアコンの磁石を分離・精製して再資源化（三菱電機が国内で家庭用エアコンに使うレアアースの約35%）。2026年4月にダイキン工業・日立製作所・東京エコリサイクルと業務用エアコン圧縮機の磁石の回収・再資源化を始めた（2027年に本格稼働の予定）",
     "pos": "希土類の分離・精製から合金・磁石まで一貫して手がける国内では数少ない企業で、磁石の生産能力は国内トップクラス。Sm₂Co₁₇ 磁石は他社に先駆けて量産し、高温・宇宙用途に使われる。2026年6月に福井県で18年ぶりの分離・精製工場の新設を公表し、350億円規模（うち175億円は国の補助）を投じて国内の製錬能力を高める。ベトナムでは分離・精製と焼結磁石を一貫生産する",
     "def": "高温に耐える Sm 系磁石は航空宇宙用途に使われ、Y₂O₃ 溶射材料は半導体製造装置の耐プラズマ皮膜に、磁石はモータ・アクチュエータや防衛電子部品につながる。防衛向けの直接納入は非開示",
     "chn": "磁石合金の一部は中国（福建省）で製造する。Dy・Tb など重希土類は中国依存が高く、研削粉（磁石加工で約2割出る）や使用済み HDD・モータからの回収と、中国以外の原料確保を進めている。企業固有の使用量と調達先は非開示",
     "ev": "A",
     "exc": 1,
-    "src": "https://www.rare-earth.jp/product.html ／ https://www.shinetsu.co.jp/sec/takefu/ ／ https://www.shinetsu-rare-earth-magnet.jp/ ／ https://www.shinetsu.co.jp/en/news/news-release/shin-etsu-chemical-to-set-up-a-base-in-china-to-manufacture-magnet-alloys-for-rare-earth-magnets/ ／ https://www.shinetsu.co.jp/en/news/news-release/shin-etsu-chemical-to-double-its-production-capacity-of-rare-earth-magnets-in-vietnam/ ／ https://www.shinetsu.co.jp/wp-content/uploads/2025/07/20260428_con_J.pdf ／ https://www.jiji.com/jc/article?k=2026061100578&g=eco ／ https://www.fukuishimbun.co.jp/articles/-/2623075 ／ https://xtech.nikkei.com/atcl/nxt/mag/nmc/18/00012/00279/ ／ https://www.shinetsu.co.jp/en/sustainability/esg_environment/resource_saving/ ／ https://patents.google.com/patent/JP5276640B2/ja ／ https://www.microsi.com/?p=11285",
+    "src": "https://www.rare-earth.jp/product.html ／ https://www.shinetsu.co.jp/sec/takefu/ ／ https://www.shinetsu-rare-earth-magnet.jp/ ／ https://www.shinetsu.co.jp/en/news/news-release/shin-etsu-chemical-to-set-up-a-base-in-china-to-manufacture-magnet-alloys-for-rare-earth-magnets/ ／ https://www.shinetsu.co.jp/en/news/news-release/shin-etsu-chemical-to-double-its-production-capacity-of-rare-earth-magnets-in-vietnam/ ／ https://www.shinetsu.co.jp/wp-content/uploads/2025/07/20260428_con_J.pdf ／ https://www.jiji.com/jc/article?k=2026061100578&g=eco ／ https://www.fukuishimbun.co.jp/articles/-/2623075 ／ https://xtech.nikkei.com/atcl/nxt/mag/nmc/18/00012/00279/ ／ https://www.shinetsu.co.jp/en/sustainability/esg_environment/resource_saving/ ／ https://patents.google.com/patent/JP5276640B2/ja ／ https://www.microsi.com/?p=11285 ／ https://www.mitsubishielectric.co.jp/ja/pr/2026/0602_co/ ／ https://www.hitachi.com/ja-jp/press/articles/2026/04/0414/",
     "note": "工程2・3は海外子会社・海外工場を含む信越化学グループとしての一貫生産範囲 ／ 2026-09-23：電子材料セグメントの売上、製品グレード、生産拠点と能力、福井の新工場、リサイクルを追記 ／ 2026-11-19：1μm 帯の高出力ファイバーレーザー用光アイソレータ（Tb 系酸化物の回転子）を追記"
   },
   {
@@ -380,13 +380,13 @@
     ],
     "own": "住友金属鉱山および100%子会社・住鉱国富電子",
     "rev": "親会社は1,000億円超／子会社非開示",
-    "prod": "フィリピン産中間体からの高純度Sc₂O₃、SmFeN磁石粉Wellmax、ボンド磁石用コンパウンド",
-    "pos": "非中国Sc供給の国内中核と、SmFeN国内単一拠点を同一グループに保有",
+    "prod": "フィリピンのニッケル製錬（コーラルベイニッケル）で回収した中間品から作る高純度Sc₂O₃（播磨事業所で最終製品に仕上げる。燃料電池向けを約2割増産する計画、2026年5月報道）、SmFeN磁石粉Wellmax、ボンド磁石用コンパウンド",
+    "pos": "非中国Sc供給の国内中核と、SmFeN国内単一拠点を同一グループに保有。Sc の回収はニッケル製錬の副産物で、2016年に事業化を決め、燃料電池向けの酸化スカンジウムは米国企業と長期販売契約を結んでいる",
     "def": "SOFC、Al–Sc航空宇宙合金、レーザー・電子材料、Dyフリー磁石",
     "chn": "Scは低～中（フィリピン→日本の代替供給側）。Smは高。HPAL稼働率、精製拠点集中、Sm原料を確認",
     "ev": "A",
     "exc": 1,
-    "src": "https://www.smm.co.jp/business/refining/products/scandium/",
+    "src": "https://www.smm.co.jp/business/refining/products/scandium/ ／ https://www2.jpx.co.jp/disc/57130/140120160428470793.pdf ／ https://biz-journal.jp/economy/post_394881.html",
     "note": "親会社のSc事業と実製造子会社のSm事業を1行に統合"
   },
   {
@@ -1183,40 +1183,71 @@
     "name": "岩谷産業",
     "jsx": "Sc DD追加",
     "stages": [
-      2
+      2,
+      3
     ],
     "subs": [
-      "02_compound"
+      "02_compound",
+      "02_metal",
+      "03_yttria_powder",
+      "03_dielectric_additive"
     ],
     "subEls": {
       "02_compound": [
+        "Y",
+        "DyTb",
+        "Sm",
         "Sc"
+      ],
+      "02_metal": [
+        "DyTb"
+      ],
+      "03_yttria_powder": [
+        "Y"
+      ],
+      "03_dielectric_additive": [
+        "Y"
       ]
     },
     "tags": [
+      "Y",
+      "DyTb",
+      "Sm",
       "Sc"
     ],
     "own": "東証プライム(8088)",
-    "rev": "1,000億円超（例外）",
-    "prod": "Sc₂O₃を含むレアアース化合物の調達、国内粉砕・品質保証",
-    "pos": "商社機能と国内加工・品質保証を組み合わせたSc商流ノード",
-    "def": "ScSZ、単結晶、Al–Scターゲット、航空宇宙・電子材料への原料供給",
-    "chn": "高。Sc₂O₃の供給国・メーカー、国内加工前原産地、中国輸出許可を確認",
+    "rev": "連結売上高 9,085億円（2026年3月期）。レアアース事業の売上は非開示",
+    "prod": "Sc₂O₃・Y₂O₃・Sm₂O₃ を含む全種類のレアアース酸化物の調達、国内粉砕・品質保証。Y₂O₃ は一般品（5N）のほか、微粒品・ナノサイズ品（焼結助剤・電子部品添加剤）、高BET品（窒化物セラミックスの焼結助剤、誘電体セラミックスの添加材）、造粒品をそろえ、微粒品などは日本で最終加工する。フッ化イットリウムなどのレアアース化合物。レアアースメタル（テルビウムメタル、ディスプロシウム-鉄合金ほか）の調達・供給。仏 Caremag の重希土類（Dy・Tb）酸化物を、JOGMEC と共同出資する日仏レアアースを通じて長期調達（2027年度に製造開始の予定）",
+    "pos": "複数の調達先を持ち、軽希土から中重希土（Y・Dy・Tb・Sc ほか）まで全種類のレアアース酸化物と、レアアースメタル・化合物を供給する商社（レアアースは自社で製造せず、仕入れて供給する）。酸化物は国内での粉砕加工と品質保証の体制を持つ。Dy・Tb は将来の日本需要の約2割に相当する長期供給契約を持つ",
+    "def": "レアアースの酸化物・金属・化合物を原料として供給する。Y₂O₃ はセラミックスの焼結助剤・誘電体（MLCC）の添加材・溶射に、Sc₂O₃ は ScSZ・単結晶・Al–Sc ターゲットに、テルビウムメタルとディスプロシウム-鉄合金は希土類磁石に使われ、航空宇宙・防衛電子部品やモータの上流につながる。防衛向けの直接納入は未確認",
+    "chn": "製品の多くは海外製で、日本で最終加工・品質保証を行う。調達先の国・企業別の内訳は非開示。日本の輸入では Y・Dy・Tb の中国依存が高い。複数の調達先を持ち、Dy・Tb は中国以外（仏でリサイクル磁石と鉱石から分離・精製）からの調達を2027年度から計画",
     "ev": "B",
     "exc": 1,
-    "src": "https://www.iwatani.co.jp/jpn/business/material/resources-advanced/products/re/",
-    "note": "会社別Sc調達比率は非開示"
+    "src": "https://www.iwatani.co.jp/jpn/business/material/resources-advanced/products/re/ ／ https://www.meti.go.jp/press/2024/03/20250317001/20250317001.html",
+    "note": "会社別Sc調達比率は非開示",
+    "tradeSubs": [
+      "02_compound",
+      "02_metal",
+      "03_yttria_powder",
+      "03_dielectric_additive"
+    ]
   },
   {
     "id": "seed-35",
     "name": "オーエステック",
     "jsx": "Sc DD追加",
     "stages": [
-      2
+      2,
+      3,
+      4
     ],
     "subs": [
       "02_compound",
-      "02_metal"
+      "02_metal",
+      "03_light_alloy",
+      "03_alsc_semi",
+      "04_target",
+      "04_am_feedstock"
     ],
     "subEls": {
       "02_compound": [
@@ -1224,21 +1255,40 @@
       ],
       "02_metal": [
         "Sc"
+      ],
+      "03_light_alloy": [
+        "Sc"
+      ],
+      "03_alsc_semi": [
+        "Sc"
+      ],
+      "04_target": [
+        "Sc"
+      ],
+      "04_am_feedstock": [
+        "Sc"
       ]
     },
     "tags": [
       "Sc"
     ],
-    "own": "非上場",
-    "rev": "小規模・条件内推定",
-    "prod": "Sc金属、酸化Sc、Al–Sc用途向け特殊レアメタル供給",
-    "pos": "少量・特殊規格の輸入・商流ノード",
-    "def": "航空宇宙Al合金、特殊光学膜、原子炉関連、研究開発",
-    "chn": "高。製造国、輸入元、原産国証明、在庫、再輸出管理を確認",
+    "own": "非上場。1992年10月設立、資本金3,000万円、本社は大阪府堺市。ドイツ（ミュンヘン）と韓国（ソウル）に提携先を持ち、本社に中国担当のスタッフを置く",
+    "rev": "売上高 約15億円（自社公表）",
+    "prod": "電子材料の専門商社。スカンジウムは、Sc 金属、酸化 Sc（蒸着材料を含む）、塩化 Sc（無水物を含む）・フッ化 Sc・硝酸 Sc・シュウ酸 Sc・硫酸 Sc・窒化 Sc、Al-Sc 合金（インゴット・粉末）、Mg-Sc 合金、Al-Sc ターゲット・Sc ターゲット、ワイヤアーク積層造形（WAAM）用のワイヤを扱う。ほかに提携先の希土類金属・高純度希土類金属・希土類合金・希土類フッ化物・希土類金属ターゲット、SiC・GaN・AlN ウェハー、スパッタリングターゲットなど",
+    "pos": "少量・特殊規格の電子材料を、国内外のメーカーとユーザーにつなぐ専門商社（自社では製造しない）。輸出入の約半分が中国との取引で、中国の材料メーカーを工場見学などで確かめたうえで推奨する。中国の半導体ユーザーへの販売も得意とする",
+    "def": "Al-Sc 合金は軽量なアルミの強度を上げ、航空宇宙部品やスポーツ用品に使われる。酸化 Sc はメタルハライドランプ、UV 検出器用の特殊光学コーティング（0.25〜5.0μm）、原子炉の中性子フィルター、SOFC の電解質、セラミックスの添加材に使われる。防衛向けの直接納入は未確認",
+    "chn": "輸出入の約半分が中国との取引（自社公表）。Sc を含む材料の製造国・輸入元の内訳は非開示",
     "ev": "B",
     "exc": 0,
-    "src": "https://www.ostech.co.jp/products/special_raremetal/scandium/",
-    "note": "量産能力・国内加工深度は要確認"
+    "src": "https://www.ostech.co.jp/products/special_raremetal/scandium/ ／ https://www.ostech.co.jp/products/special_raremetal/rare_earth/ ／ https://www.ostech.co.jp/company/ ／ https://www.ostech.co.jp/",
+    "tradeSubs": [
+      "02_compound",
+      "02_metal",
+      "03_light_alloy",
+      "03_alsc_semi",
+      "04_target",
+      "04_am_feedstock"
+    ]
   },
   {
     "id": "seed-36",
@@ -1505,16 +1555,30 @@
     "name": "JX金属",
     "jsx": "正式採用追加",
     "stages": [
+      2,
       3,
       4
     ],
     "subs": [
+      "02_compound",
+      "02_metal",
       "03_yag_crystal",
       "04_target",
       "03_alsc_semi",
       "04_laser_medium"
     ],
     "subEls": {
+      "02_compound": [
+        "Y",
+        "DyTb",
+        "Sm",
+        "Sc"
+      ],
+      "02_metal": [
+        "DyTb",
+        "Sm",
+        "Sc"
+      ],
       "03_yag_crystal": [
         "Y"
       ],
@@ -1530,22 +1594,28 @@
     },
     "tags": [
       "Y",
+      "DyTb",
+      "Sm",
       "Sc"
     ],
-    "own": "東証プライム(5016)。AlScスパッタリングターゲットは薄膜材料事業。YAGセラミックスの担当事業部・製造拠点・子会社は公式公開資料で非開示。",
+    "own": "東証プライム(5016)。レアメタル・レアアースの商社機能はグループの JX金属商事が担う。AlScスパッタリングターゲットは薄膜材料事業。YAGセラミックスの担当事業部・製造拠点・子会社は公式公開資料で非開示。",
     "rev": "連結売上高8,846億円（2026年3月期）／YAGセラミックス事業売上は非開示（開発品）",
-    "prod": "Nd:YAG・Yb:YAG等の透明YAGセラミックス（最大6インチ、高均質・高濃度ドープ）。／低酸素AlSc合金スパッタリングターゲット（開発品、AlScN圧電膜・BAW/RFフィルタ向け）。",
+    "prod": "グループの JX金属商事が、Y・Sc・Sm・Tb・Dy の金属・酸化物・塩類（塩化物・硝酸塩・フッ化物・酢酸塩ほか）を取り扱う（他社製品を含む）。 ／ 豪 RZ Resources の Copi ミネラルサンド鉱山（レアアース原料のモナザイトを含む）の開発に、戦略パートナーとして丸紅と参画（2025年6月）。 ／ 米 Tronox と、西豪州の分解・浸出プラントと米国の製錬所の事業化調査を始めた（2026年9月、Nd・Pr・Dy・Tb・Sm・Gd・Y の酸化物を最大で年1万t、調査は2027年に完了予定）。 ／ Nd:YAG・Yb:YAG等の透明YAGセラミックス（最大6インチ、高均質・高濃度ドープ）。 ／ 低酸素AlSc合金スパッタリングターゲット（開発品、AlScN圧電膜・BAW/RFフィルタ向け）。",
     "pos": "YAGはセラミックス原料粉体のハンドリング・焼結技術を応用。AlScターゲットは薄膜材料事業が高純度化・合金化・組織制御を用いて開発。構造用Al-Sc合金材の製造・加工は公開情報で確認できない。",
     "def": "EX-Fusionとレーザー核融合向け共同開発。高出力レーザー、宇宙センシング等へ接続。防衛納入は非開示。 ／ RFフィルターはレーダー・衛星通信へ転用可能だが、会社用途は移動通信端末中心。",
-    "chn": "Y・Sc原料の調達国と中国比率は非開示。AlScターゲットは開発品で、Sc原料ソース・量産拠点・認定状況も非開示。",
+    "chn": "Y・Sc原料の調達国と中国比率は非開示。AlScターゲットは開発品で、Sc原料ソース・量産拠点・認定状況も非開示。 ／ レアアースの製錬は、中国以外（豪州・米国）での立ち上げを Tronox と調査中。",
     "bom": "YAG（Y₃Al₅O₁₂）を製品として明示。 ／ AlScターゲットを公式掲載。",
     "gap": "Y₂O₃の原産国、非中国供給比率、在庫、YAG量産能力と認証顧客を確認。 ／ AlSc量産開始、単独シェア、航空宇宙・防衛顧客、Sc原産国を確認。",
     "ev": "A",
     "exc": 0,
     "formal": true,
     "formalSource": "採用候補（Y／04_opt） ／ 監視（Sc／04_target）",
-    "src": "https://www.jx-nmm.com/products/development/yag/ ／ https://www.jx-nmm.com/products/sputtering/alsc/ ／ https://www.jx-nmm.com/company/industry/thin_film/ ／ https://www.jx-nmm.com/newsrelease/2025/10/14/upload_files/6019045_01_20251014_01.pdf ／ https://www2.jpx.co.jp/disc/50160/140120260510521173.pdf",
-    "note": "Stage 03『結晶（YAG・SAM）・セラミックス・前駆体』『Al-Sc母合金（構造材・半導体）』、Stage 04『固体レーザー発振器（YAG）』『薄膜・スパッタリングターゲット』を横断。母合金分類はAlScターゲット用合金の調製・加工能力に基づくもので、航空構造用Al-Sc材の実績を意味しない。"
+    "src": "https://www.jx-nmm.com/products/development/yag/ ／ https://www.jx-nmm.com/products/sputtering/alsc/ ／ https://www.jx-nmm.com/company/industry/thin_film/ ／ https://www.jx-nmm.com/newsrelease/2025/10/14/upload_files/6019045_01_20251014_01.pdf ／ https://www2.jpx.co.jp/disc/50160/140120260510521173.pdf ／ https://www.jx-kinzokushoji.com/product/specialty/handling.html ／ https://www.marubeni.com/jp/news/2025/info/00037.html ／ https://s1.q4cdn.com/960380961/files/doc_news/Tronox-Announces-Signing-of-a-Cooperation-and-Investment-Agreement-with-JX-Advanced-Metals-to-Advance-Rare-Earth-Strategy-2026.pdf",
+    "note": "Stage 03『結晶（YAG・SAM）・セラミックス・前駆体』『Al-Sc母合金（構造材・半導体）』、Stage 04『固体レーザー発振器（YAG）』『薄膜・スパッタリングターゲット』を横断。母合金分類はAlScターゲット用合金の調製・加工能力に基づくもので、航空構造用Al-Sc材の実績を意味しない。",
+    "tradeSubs": [
+      "02_compound",
+      "02_metal"
+    ]
   },
   {
     "id": "seed-45",
@@ -10112,5 +10182,155 @@
     "exc": 0,
     "src": "https://koike-japan.com/site/koike/get/params_E449791033_Dattachment/289468/FIBERTEX-Zero1.pdf",
     "note": "2026-11-21：産業用レーザーの調査で新規収録。ファイバーレーザー機の現行の構成は要確認。"
+  },
+  {
+    "id": "trade-sojitz",
+    "name": "双日",
+    "stages": [
+      2
+    ],
+    "subs": [
+      "02_compound"
+    ],
+    "subEls": {
+      "02_compound": [
+        "Y",
+        "DyTb",
+        "Sm"
+      ]
+    },
+    "tags": [
+      "Y",
+      "DyTb",
+      "Sm"
+    ],
+    "own": "東証プライム（2768）。JOGMEC と共同出資する日豪レアアース（JARE）を通じて豪ライナスに出資",
+    "rev": "連結収益 2兆7,574億円（2026年3月期、IFRS）。レアアース事業の売上は非開示",
+    "prod": "豪ライナスがマレーシアで分離・精製した重希土類（Dy・Tb）の日本向け輸入（2025年10月開始）。Sm は2026年4〜6月期、Y は2027年後半以降に輸入を始める予定（Lu・Gd も対象）",
+    "pos": "総合商社（自社ではレアアースを製造しない）。中国以外から重希土類を日本へ供給する主要な経路。ライナスの Dy・Tb の最大65%を日本向けに確保し（国内需要の約3割）、2026年の契約更新で中重希土類の最大75%に広げた",
+    "def": "Dy・Tb を使う耐熱磁石を通じて、航空・宇宙用モータやアクチュエータの上流につながる（防衛向けの直接納入は未確認）",
+    "chn": "中国以外（豪州で採掘、マレーシアで分離・精製）の供給源。中国依存を下げる役割",
+    "exc": 1,
+    "src": "https://monoist.itmedia.co.jp/mn/articles/2303/20/news014.html ／ https://www.logi-today.com/924215 ／ https://www.mining.com/web/japans-sojitz-to-expand-australian-rare-earth-imports-as-partner-broadens-product-lineup ／ https://www.newsweekjapan.jp/articles/-/338649",
+    "tradeSubs": [
+      "02_compound"
+    ]
+  },
+  {
+    "id": "trade-sumitomo-corp",
+    "name": "住友商事",
+    "stages": [
+      2
+    ],
+    "subs": [
+      "02_compound"
+    ],
+    "subEls": {
+      "02_compound": [
+        "DyTb"
+      ]
+    },
+    "tags": [
+      "DyTb"
+    ],
+    "own": "東証プライム（8053）。北米の事業は米州住友商事が担う",
+    "rev": "連結収益 7兆3,373億円（2026年3月期、IFRS）。レアアース事業の売上は非開示",
+    "prod": "米 Ucore が分離・精製する中重希土類（Dy ほか）の日本向け販売（2026年6月に協業契約。供給開始時期は未公表）。米 MP Materials のレアアース（Nd・Pr ほか）の日本向け独占販売代理店（2023年2月）。カザフスタンでの合弁（2012年に工場開所）",
+    "pos": "総合商社（自社ではレアアースを製造しない）。北米で分離・精製した中重希土類を、日本の磁石メーカーへつなぐ販売窓口。Ucore は2026年7月に純度99.9%の Dy 酸化物を評価用に出荷",
+    "def": "Dy を使う耐熱磁石を通じて、モータ・アクチュエータや防衛電子部品の上流につながる（防衛向けの直接納入は未確認）",
+    "chn": "中国以外（米国・カナダで分離・精製）の供給源を開拓",
+    "exc": 1,
+    "src": "https://www.mining.com/?p=1208546 ／ https://www.miningweekly.com/article/ucore-sends-commercial-grade-dysprosium-samples-for-offtaker-evaluation-2026-07-07 ／ https://www.jetro.go.jp/biznews/2023/02/1860468e20fe59c4.html ／ https://www.sumitomocorp.com/en/jp/news/release/2012/group/20121105_2",
+    "tradeSubs": [
+      "02_compound"
+    ]
+  },
+  {
+    "id": "recycle-mitsubishi-materials",
+    "name": "三菱マテリアル",
+    "stages": [
+      2
+    ],
+    "subs": [
+      "02_recycle"
+    ],
+    "subEls": {
+      "02_recycle": [
+        "DyTb"
+      ]
+    },
+    "tags": [
+      "DyTb"
+    ],
+    "own": "東証プライム（5711）",
+    "rev": "レアアースのリサイクル事業の売上は非開示",
+    "prod": "使用済み磁石・電池からレアアースを回収する米 ReElement Technologies への出資（2026年3月に覚書）と、日本での共同リサイクル事業の検討（開始時期は未定）。使用済みエアコン圧縮機からネオジム磁石を回収する実証（圧縮機 約2.5万台、磁石 約2t）",
+    "pos": "国内の非鉄製錬・金属リサイクル大手。ReElement との協業は、日米首脳が支援で合意した日米企業の13案件の1つ",
+    "def": "再生した Dy・Tb を含む磁石原料を通じて、モータ・アクチュエータの上流につながり得る（防衛向けの直接納入は未確認）",
+    "chn": "中国に依存しない再生原料（使用済み磁石）の確保を目指す",
+    "exc": 1,
+    "src": "https://www.nippon.com/en/news/yjj2026033100834 ／ https://resource-recycling.com/e-scrap/2026/03/31/reelement-mitsubishi-partner-on-rare-earth-supply-chains/ ／ https://www.meti.go.jp/policy/recycle/main/admin_info/committee/a/15/hairi15_04.pdf"
+  },
+  {
+    "id": "trade-toyota-tsusho",
+    "name": "豊田通商（豊通マテリアル）",
+    "stages": [
+      2
+    ],
+    "subs": [
+      "02_compound"
+    ],
+    "subEls": {
+      "02_compound": [
+        "DyTb",
+        "Sm"
+      ]
+    },
+    "tags": [
+      "DyTb",
+      "Sm"
+    ],
+    "own": "東証プライム（8015）。レアアースの取引は100%子会社の豊通マテリアル（名古屋市、2017年に豊通レアアースを吸収合併）が担う",
+    "rev": "連結収益 11兆5,619億円（2026年3月期、IFRS）。レアアース事業の売上は非開示",
+    "prod": "リチウムとレアアースの調達・供給。豊田通商グループが投資開発する生産拠点と、独自に開拓したサプライヤーから仕入れ、EV の電池・モータ向けのほか、ガラス・セラミック、建設建材、医療などの用途に国内外（中国・韓国・欧州・東南アジアほか）へ供給する。ナミビア（ロフダル）での重希土類（Dy・Tb など）の探査・開発に JOGMEC と参画（2026年7月に事業会社を設立、事業化の最終判断は2026年度中）",
+    "pos": "総合商社（自社ではレアアースを製造しない）。自動車産業向けの原料・部材調達を担い、EV・HEV モータの磁石や電池に使うレアアースの販売を強化している",
+    "def": "Dy・Tb・Sm を使う磁石の原料を通じて、モータ・アクチュエータの上流につながる（防衛向けの直接納入は未確認）",
+    "chn": "仕入れ先の国の内訳は非開示。中国以外では、ナミビアでの重希土類の開発に参画している",
+    "exc": 1,
+    "src": "https://www.toyota-tsusho.com/press/detail/170324_003923.html ／ https://www.toyota-tsusho.com/press/detail/260318_006804.html ／ https://www.toyota-tsusho.com/press/detail/260730_006883.html ／ https://www.toyotsumaterial.co.jp/business/trading/",
+    "tradeSubs": [
+      "02_compound"
+    ]
+  },
+  {
+    "id": "trade-marubeni",
+    "name": "丸紅",
+    "stages": [
+      2
+    ],
+    "subs": [
+      "02_compound"
+    ],
+    "subEls": {
+      "02_compound": [
+        "DyTb",
+        "Sm"
+      ]
+    },
+    "tags": [
+      "DyTb",
+      "Sm"
+    ],
+    "own": "東証プライム（8002）。レアアースの輸入・販売は子会社の丸紅テツゲンメタルズ（金属鉱産第二部）が担う",
+    "rev": "連結収益 8兆2,658億円（2026年3月期、IFRS）。レアアース事業の売上は非開示",
+    "prod": "丸紅テツゲンメタルズの金属鉱産第二部が、レアアースをクロム鉱石・タングステンとともに輸入・販売する（輸入先は中国など。電子部品・合金鉄などの原材料向け。元素・形の内訳は非開示）。豪 RZ Resources が100%権益を持つ、ニューサウスウェールズ州の Copi ミネラルサンド鉱山とクイーンズランド州の鉱物処理プラントの開発調査に1,500万豪ドルを拠出（2025年11月）。事業性が確認されれば、生産する製品（ルチル・イルメナイト・ジルコン、永久磁石向けのレアアース原料であるモナザイトなど）の販売権と、最大5%の権益を取得する権利を持つ。JX金属と3社で事業性評価・環境影響評価を進める",
+    "pos": "総合商社（自社ではレアアースを製造しない）。レアアースの販売窓口は子会社の丸紅テツゲンメタルズで、本体は資源投資を通じて、中流・下流まで含めた供給網づくりを目指す",
+    "def": "レアアース原料を通じて、電子部品や永久磁石の上流につながる（防衛向けの直接納入は未確認）",
+    "chn": "丸紅テツゲンメタルズのレアアースは中国などからの輸入。豪州の RZ Resources の案件は、中国以外の供給源の開発",
+    "exc": 1,
+    "src": "https://marubeni-tetsugenmetals.com/product/minerals ／ https://www.marubeni.com/jp/news/2025/info/00037.html ／ https://www.mining-technology.com/news/marubeni-invests-australian-critical-minerals/",
+    "tradeSubs": [
+      "02_compound"
+    ]
   }
 ]
